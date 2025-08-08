@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(43, 65%, 17%);
+  --muted: hsl(190, 25%, 95%);
+  --muted-foreground: hsl(43, 25%, 44%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(43, 65%, 17%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(43, 65%, 17%);
+  --border: hsl(190, 20%, 90%);
+  --input: hsl(190, 20%, 90%);
+  --primary: hsl(138, 62%, 54%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(190, 25%, 95%);
+  --secondary-foreground: hsl(43, 25%, 24%);
+  --accent: hsl(190, 25%, 95%);
+  --accent-foreground: hsl(43, 25%, 24%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --ring: hsl(43, 65%, 17%);
+  --radius: 0.75rem;
+  
+  /* Custom retro colors */
+  --retro-aqua: hsl(180, 30%, 84%);
+  --retro-green: hsl(138, 62%, 54%);
+  --retro-pink: hsl(0, 56%, 70%);
+  --retro-blue: hsl(209, 57%, 35%);
+  --retro-light-blue: hsl(180, 60%, 96%);
+}
+
+.dark {
+  --background: hsl(240, 10%, 4%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(240, 4%, 16%);
+  --muted-foreground: hsl(240, 5%, 65%);
+  --popover: hsl(240, 10%, 4%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(240, 10%, 4%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(240, 4%, 16%);
+  --input: hsl(240, 4%, 16%);
+  --primary: hsl(138, 62%, 54%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(240, 4%, 16%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(240, 4%, 16%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 63%, 31%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(240, 5%, 84%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased text-foreground min-h-screen;
+    background: linear-gradient(135deg, var(--retro-aqua), var(--retro-light-blue), var(--retro-aqua));
+  }
+}
+
+@layer utilities {
+  .bg-retro-aqua {
+    background-color: var(--retro-aqua);
+  }
+  
+  .bg-retro-green {
+    background-color: var(--retro-green);
+  }
+  
+  .bg-retro-pink {
+    background-color: var(--retro-pink);
+  }
+  
+  .bg-retro-blue {
+    background-color: var(--retro-blue);
+  }
+  
+  .bg-retro-light-blue {
+    background-color: var(--retro-light-blue);
+  }
+  
+  .text-retro-blue {
+    color: var(--retro-blue);
+  }
+  
+  .text-retro-green {
+    color: var(--retro-green);
+  }
+  
+  .text-retro-pink {
+    color: var(--retro-pink);
+  }
+  
+  .border-retro-green {
+    border-color: var(--retro-green);
+  }
+  
+  .border-retro-pink {
+    border-color: var(--retro-pink);
+  }
+  
+  .shadow-retro {
+    box-shadow: 0 4px 15px rgba(43, 90, 135, 0.15);
+  }
+  
+  .shadow-retro-lg {
+    box-shadow: 0 8px 25px rgba(43, 90, 135, 0.2);
+  }
+}
